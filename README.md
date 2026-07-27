@@ -2,7 +2,7 @@
 
 An exploratory data analysis of the remote **Data Engineer** job market, answering one question: **which skills should you learn if you want a remote data engineering job?**
 
-Built with SQL on the 2023 data jobs dataset from [Luke Barousse's SQL course](https://lukebarousse.com/sql), which contains hundreds of thousands of real job postings with salaries and required skills.
+Built with SQL on the 2026 data jobs dataset from [Luke Barousse's SQL course](https://lukebarousse.com/sql), which contains hundreds of thousands of real job postings with salaries and required skills.
 
 ## Questions explored
 
