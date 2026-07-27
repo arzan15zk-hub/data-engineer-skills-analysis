@@ -24,3 +24,32 @@ HAVING
 ORDER BY
   median_salary DESC
 LIMIT 25;
+
+/* 
+skills	 median_salary	demand_count
+rust	      210000.0	  232
+golang	    184000.0	  912
+terraform	  184000.0	  3248
+spring	    175500.0	  364
+neo4j	      170000.0	  277
+gdpr	      169615.5	  582
+zoom	      168437.5	  127
+graphql	    167500.0	  445
+mongo	      162250.0	  265
+fastapi	    157500.0	  204
+django	    155000.0	  265
+bitbucket	  155000.0	  478
+crystal	    154223.5	  129
+c	          151500.0	  444
+atlassian	  151500.0	  249
+typescript	151000.0	  388
+kubernetes	150500.0	  4202
+ruby	      150000.0	  736
+node	      150000.0	  179
+airflow	    150000.0	  9996
+css	        150000.0	  262
+redis	      149000.0	  605
+vmware	    148798.25	  136
+ansible	    148798.25	  475
+jupyter	    147500.0	  400
+/*
